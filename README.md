@@ -1,4 +1,4 @@
-# GERADOR-DE-RELAT-RIO-SMS
+# GERADOR-DE-RELATóRIO-SMS
 Esse relatório traz um resumo completo do disparo de SMS, usando as informações do print da plataforma para montar um Excel organizado.
 import os
 import re
